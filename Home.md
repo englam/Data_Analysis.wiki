@@ -20,5 +20,5 @@ source /etc/bashrc
 
 
 ## Run Canopy
-<br><br>
+<br>
 /root/Canopy/canopy_cli
