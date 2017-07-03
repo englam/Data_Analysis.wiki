@@ -4,7 +4,7 @@ https://www.enthought.com/products/canopy/package-index/
 <br><br>
 
 ## For Ubuntu installation if error occurs.
-<br><br>
+<br>
 gedit /etc/profile
 <br>
 gedit /etc/bashrc
@@ -13,7 +13,7 @@ Add below commands: <br>
 export LC_ALL="en_US.UTF-8"
 export LANG="en_US.UTF-8"
 
-<br><br>
+<br>
 source /etc/profile
 source /etc/bashrc
 <br><br>
